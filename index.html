@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AsR7</title>
+  <meta name="description" content="Creative polymath. Hacking. Sound. Form." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@100;200;300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <canvas id="heroCanvas"></canvas>
+
+  <!-- Text layer — fixed, morphs on scroll thresholds -->
+  <div class="text-layer">
+    <div class="text-layer__inner">
+      <h2 class="text-layer__title"></h2>
+      <p class="text-layer__desc"></p>
+    </div>
+  </div>
+
+  <!-- Scrollable gallery -->
+  <div class="gallery">
+    <section class="gallery__hero">
+      <h1 class="hero__mark">A<span class="hero__s">s</span>R7</h1>
+    </section>
+
+
+
+
+
+    <div class="gallery__marker" data-section="1"></div>
+    <div class="gallery__img gi--13"><img src="ingest/pot4.jpg" alt="" /></div>
+    <div class="gallery__img gi--2" data-flip-scroll><img src="ingest/art1.jpg" alt="" /></div>
+    <div class="gallery__img gi--3"><img src="ingest/pot1.jpg" alt="" /></div>
+    <div style="height:5vw"></div>
+    <div class="gallery__marker" data-section="2"></div>
+    <div class="gallery__img gi--6" data-flip-scroll data-color><img src="ingest/art2.jpg" alt="" style="filter:none" /></div>
+    <div class="gallery__img gi--7"><img src="ingest/ff1.jpg" alt="" /></div>
+    <div class="gallery__img gi--8"><img src="ingest/pot2.jpg" alt="" /></div>
+    <div style="height:5vw"></div>
+    <div class="gallery__marker" data-section="3"></div>
+    <div class="gallery__img gi--9" data-flip-scroll><img src="ingest/ff2.jpg" alt="" /></div>
+    <div class="gallery__img gi--10" data-color><img src="ingest/pose3.jpg" alt="" style="filter:none" /></div>
+    <div class="gallery__img gi--11"><img src="ingest/pot3.jpg" alt="" /></div>
+    <div class="gallery__img gi--15"><img src="ingest/big-money.jpg" alt="" /></div>
+    <div class="gallery__img gi--14" data-color><img src="ingest/ff3.jpg" alt="" style="filter:none" /></div>
+    <div class="gallery__img gi--16"><img src="ingest/pose2.jpg" alt="" /></div>
+    <div class="gallery__img gi--17"><img src="ingest/pose4.jpg" alt="" /></div>
+
+
+
+
+
+    <div style="height:2vw"></div>
+  </div>
+
+  <img id="heroSource" src="ingest/bg2.jpg" style="display:none" alt="" />
+  <script src="lib/gsap.min.js"></script>
+  <script src="lib/ScrollTrigger.min.js"></script>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
